@@ -6,17 +6,3 @@ Changes to be committed:
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
         Githistory.txt для тесту змін
-
-git log:
-commit 762bae957bd76a5b63f9daaccf6ae0e111cf8ddc (HEAD -> master)
-Author: Yakovlev Illia <yyakovlevilya77@gmail.com>
-Date:   Mon Mar 30 04:02:20 2026 +0300
-
-    Створено файл Githistory.txt
-
-commit a239c087a25b5b48bd1407994a96b3a403226dba
-Author: Yakovlev Illia <yyakovlevilya77@gmail.com>
-Date:   Mon Mar 30 03:55:46 2026 +0300
-
-    Додано файл Readme.txt що містить інфо про статус та об'єкти Git
-:
