@@ -1,0 +1,8 @@
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   Readme.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Githistory.txt для тесту змін
