@@ -10,7 +10,7 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 
 Вміст папки .git/objects:
-Directory: C:\Users\MadScientist_1918\Desktop\PythonCpp\Lab01Yakovlev\.git\objects
+# Directory: C:\Users\MadScientist_1918\Desktop\PythonCpp\Lab01Yakovlev\.git\objects
 
 
 Mode                 LastWriteTime         Length Name
