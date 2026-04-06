@@ -20,7 +20,7 @@ d-----        30.03.2026      3:20                info
 d-----        30.03.2026      3:20                pack
 
 Зміст об'єкта 5231140a4087e1757f399f3d02939b18b88bd0 папки bb:
-Статус репозиторію після створення цього файлу:
+Статус репозиторію після створення цього файлу 1:
 On branch master
 
 No commits yet
@@ -31,4 +31,4 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 
-Зміст об'єкта 
+Зміст об'єкта
